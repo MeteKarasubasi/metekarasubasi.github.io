@@ -1,0 +1,142 @@
+:root {
+  color-scheme: light;
+  --ink: #202b36;
+  --muted: #49596a;
+  --accent: #244c75;
+  --rule: #d7dfe8;
+  --paper: #fff;
+  --background: #f1f4f7;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--background);
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.resume {
+  max-width: 58rem;
+  margin: 2.5rem auto;
+  padding: clamp(1.25rem, 6vw, 4rem);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+}
+
+header {
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+h1, h2, h3, p { margin: 0; }
+
+h1 {
+  font-size: clamp(1.85rem, 5vw, 2.65rem);
+  line-height: 1.16;
+  letter-spacing: -0.035em;
+}
+
+.role {
+  margin-top: 0.4rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  padding: 0;
+  margin: 0.85rem 0 0;
+  list-style: none;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+h2 {
+  margin: 2rem 0 0.9rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--rule);
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.skills p + p { margin-top: 0.35rem; }
+.label { font-weight: 650; }
+
+.experience + .experience,
+.project + .project { margin-top: 1.25rem; }
+
+.experience-head, .education-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 1rem;
+}
+
+.org, .date, .stack {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.org, .stack { margin: 0.2rem 0 0.35rem; }
+
+.experience ul, .awards {
+  margin: 0.35rem 0 0;
+  padding-inline-start: 1.3rem;
+}
+
+.experience li + li, .awards li + li { margin-top: 0.2rem; }
+
+.project-link {
+  margin-top: 0.2rem;
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 60rem) {
+  .resume { margin: 1rem; }
+}
+
+@media (max-width: 36rem) {
+  .resume {
+    margin: 0;
+    border: 0;
+  }
+
+  .experience-head, .education-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media print {
+  :root { background: white; }
+
+  .resume {
+    border: 0;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  h2 { break-after: avoid; }
+  .experience, .project, .short-section { break-inside: avoid; }
+}
