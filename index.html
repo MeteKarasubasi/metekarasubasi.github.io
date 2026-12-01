@@ -82,92 +82,92 @@
     <article class="project">
       <h3>Artofly - Dijital Sanat Tarihi Galerisi</h3>
       <p class="stack">React, TypeScript, Vite, Supabase</p>
-      <p>15 döneme yayılan 1.500 eser için iki dilli bir galeri geliştirdim. Arşiv indeksini uygulama paketinden ayırdım, arşiv ve eser sayfalarını ihtiyaç anında yükledim.</p>
+      <p>Vite’ta 1.500 eserlik arşiv indeksini ayrı pakete aldım. Arşiv ve eser sayfalarını gecikmeli yükleyerek ilk açılışta gereken kodu sınırladım.</p>
       <p class="project-link"><a class="live-link" href="https://www.artofly.com/tr">www.artofly.com/tr</a></p>
     </article>
     <article class="project">
       <h3>Interface Manager - Uzaktan Ekran ve Kontrol Sistemi</h3>
       <p class="stack">Swift, React Native, TypeScript, WebRTC, Supabase</p>
-      <p>Mac ekranını ve Android’den gelen kontrol girdilerini WebRTC ile taşıdım. Cihaz keşfi ve oturum sinyalleşmesini Supabase’e, kontrol yetkisini Mac’in oturum bazlı onayına bağladım.</p>
+      <p>Mac ekranını WebRTC ile Android’e taşıdım. Klavye kanalında ekleme ve silme farklarını göndererek her düzenlemede aktarılan veriyi sınırladım.</p>
     </article>
     <article class="project">
       <h3>AI Task Manager - Yapay Zekâ Destekli Görev Yönetim Sistemi</h3>
       <p class="stack">Django, React Native, JavaScript, REST API</p>
-      <p>Web ve mobil istemciyi ortak Django REST API’ye bağladım. Sesli giriş ve yapay zekâ önerileriyle görev oluşturmayı, Kanban görünümüyle görev takibini destekledim.</p>
+      <p>Web ve mobil için görev kurallarını ortak Django REST API’de topladım. Yazıyla girişi azaltmak için konuşmayı metne dönüştüren bir uç nokta ekledim.</p>
     </article>
     <article class="project">
       <h3>Sentiment Chat - Duygu Analizi Destekli Sohbet Uygulaması</h3>
       <p class="stack">C# .NET Core, React, React Native, Python NLP</p>
-      <p>Web ve mobil istemcileri ortak .NET API’ye bağladım. Türkçe mesaj analizini ayrı bir Python BERT servisine alarak sohbet ve model katmanlarını ayırdım.</p>
+      <p>Türkçe BERT analizini ayrı Python servisine aldım. .NET’te ortak servis arayüzü kullanarak analiz sağlayıcısı değişikliklerini sohbet akışından ayırdım.</p>
       <p class="project-link"><a class="live-link" href="https://sentiment-chat-frontend.vercel.app">sentiment-chat-frontend.vercel.app</a></p>
     </article>
     <article class="project">
       <h3>RARE - Otonom Test Migration Platformu</h3>
       <p class="stack">Python, LangChain, RAG, Gemini API, ChromaDB</p>
-      <p>Ekibimle birlikte Selenium, Robot Framework ve Playwright testlerinin dönüşümünü çok ajanlı RAG ile otomatikleştirdik. 8.400 senaryoda %99,92 sözdizimi doğruluğu elde ettik.</p>
+      <p>Ekibimle birlikte Selenium, Robot Framework ve Playwright arasındaki manuel test dönüşümünü RAG ve çok ajanlı iş akışıyla otomatikleştirdik. 8.400 senaryoda %99,92 sözdizimi doğruluğu elde ettik.</p>
     </article>
     <article class="project">
       <h3>Okey - Gerçek Zamanlı Çevrim İçi Okey Oyunu</h3>
       <p class="stack">TypeScript, React Native, Expo, WebSocket, Cloudflare Durable Objects, Supabase</p>
-      <p>Oda durumunu ayrı Durable Object’lerde tuttum ve hamleleri sunucuda doğruladım. WebSocket Hibernation ile oda işlemleri askıdayken bağlantıları açık tuttum.</p>
+      <p>Oda durumunu Durable Object başına izole edip hamleleri sunucuda doğruladım. WebSocket Hibernation ile boşta kalan odaları askıya alırken bağlantıları korudum.</p>
       <p class="project-link"><a class="live-link" href="https://metekarasubasi.github.io/Okey/">metekarasubasi.github.io/Okey</a></p>
     </article>
     <article class="project">
       <h3>Langame - Yapay Zekâ Destekli Dil Öğrenme Platformu</h3>
       <p class="stack">Laravel, Vue, Inertia.js, PostgreSQL, Tailwind CSS</p>
-      <p>Kullanıcının yanıtlarına göre tekrar zamanını SM-2 ile hesapladım. Kelime, ders ve egzersiz ilerlemesini Laravel servislerine ayırıp Inertia/Vue arayüzünde birleştirdim.</p>
+      <p>Tekrar aralıklarını yanıt performansına göre SM-2 ile güncelledim. Laravel sorgularıyla tekrar zamanı gelen kelimeleri seçerek çalışma sırasını otomatikleştirdim.</p>
       <p class="project-link"><a class="live-link" href="https://langame-edu.onrender.com">langame-edu.onrender.com</a></p>
     </article>
     <article class="project">
       <h3>R.E.V.E.N.A.N.T. - JARVIS AI Masaüstü Asistanı</h3>
       <p class="stack">TypeScript, Electron, React, Three.js, Python, Ollama</p>
-      <p>Görevleri uzman ajanlara yönlendiren bir Electron asistanı geliştirdim. Ollama modellerini cihazda çalıştıran akışı sesli etkileşim ve Three.js arayüzüyle birleştirdim.</p>
+      <p>İstekleri görev türüne göre uzman ajanlara yönlendirdim. Ollama modellerini cihazda çalıştırarak metin üretimi için bulut API’si ihtiyacını kaldırdım.</p>
     </article>
     <article class="project">
       <h3>Dermatoloji Hastane Otomasyonu ve AI Analiz Sistemi</h3>
       <p class="stack">TypeScript, React, FastAPI, PyTorch</p>
-      <p>PyTorch ile melanom modelini ayrı bir FastAPI servisinde çalıştırdım. Tahmin sonuçlarını randevu ve muayene akışına bağlayarak hekim arayüzünde gösterdim.</p>
+      <p>PyTorch çıkarımını ayrı bir FastAPI servisine taşıdım. Görüntü yükleme ve analiz sonucu incelemeyi hekim arayüzünde tek iş akışında topladım.</p>
     </article>
     <article class="project">
       <h3>Elektrikli Araç Rota ve Şarj Planlama Platformu</h3>
       <p class="stack">Django, Django REST Framework, PostgreSQL, Google Maps API</p>
-      <p>Ekibimle birlikte rota, araç menzili ve şarj istasyonu verilerini birleştirdik. Menzilin yetmediği rotalarda gerekli şarj duraklarını hesaplayan bir akış geliştirdik.</p>
+      <p>Ekibimle birlikte Google Maps rota verisini araç menziliyle birleştirdik. Menzilin yetmediği rotalarda şarj durağı planlamasını otomatikleştirdik.</p>
     </article>
     <article class="project">
       <h3>Ticket Management System</h3>
       <p class="stack">ASP.NET Core 8, SignalR, Entity Framework Core, 3-Tier Architecture</p>
-      <p>Arayüzü, iş kurallarını ve veri erişimini üç katmana ayırdım. SignalR ile anlık bildirim gönderdim ve raporlama servislerini birim testlerle doğruladım.</p>
+      <p>İş kurallarını ayrı servis katmanına aldım. SignalR ile atama ve durum bildirimlerini anlık ilettim, rapor hesaplarını birim testlerle doğruladım.</p>
     </article>
     <article class="project">
       <h3>Kayra Alüminyum - Kurumsal Web Sitesi ve Yönetim Paneli</h3>
       <p class="stack">ASP.NET Core, MSSQL, EF Core, JWT, HTML/CSS/JS</p>
-      <p>Barındırma ortamına uyum için siteyi statik arayüz ve ASP.NET Core API olarak ayırdım. Ürün kataloğu ve JWT korumalı yönetim panelini MSSQL’e bağladım.</p>
+      <p>Katalog ve JWT korumalı yönetimi ortak ASP.NET Core API’ye bağladım. Arayüzü statik dosyalara ayırarak ön yüzde Node.js çalışma zamanı ihtiyacını kaldırdım.</p>
       <p class="project-link"><a class="live-link" href="https://kayra-aluminyum.vercel.app">kayra-aluminyum.vercel.app</a></p>
     </article>
     <article class="project">
       <h3>Alarmy Smart - Akıllı Alarm Uygulaması</h3>
       <p class="stack">React Native, Expo, TypeScript</p>
-      <p>iOS ve Android için tek kod tabanı kullandım. Kullanıcı davranışına göre uyarlanan alarm akışını mobil bildirimlerle birleştirdim.</p>
+      <p>React Native ve Expo ile iOS ve Android’de ortak alarm ve bildirim akışı kurup platforma özgü kod tekrarını azalttım.</p>
     </article>
     <article class="project">
       <h3>HealTree - Sağlık Bilgi ve Graf Veritabanı Sistemi</h3>
       <p class="stack">TypeScript, React, Flask, Neo4j</p>
-      <p>Hastalık, ilaç, belirti ve tedavi ilişkilerini Neo4j’de modelledim. Flask API’den gelen bağlantıları React’te etkileşimli bir graf olarak gösterdim.</p>
+      <p>Hastalık ve ilaç ilişkilerini Neo4j’de Cypher ile sorguladım. İlgili kayıtları React grafında bir araya getirip ilişki aramasını tek ekrana indirdim.</p>
     </article>
     <article class="project">
       <h3>Notiva - Yapay Zekâ Destekli Not ve Görev Planlama Uygulaması</h3>
       <p class="stack">Kotlin, Room, Gemini API</p>
-      <p>Kotlin ile notları ve görevleri Room’da cihaz üzerinde sakladım. Görev hatırlatıcılarını ve Gemini destekli asistanı aynı Android uygulamasına entegre ettim.</p>
+      <p>Notları ve görevleri Room DAO’larıyla cihazda sakladım. Çevrim dışı erişimi ve Android bildirimleriyle görev hatırlatmayı aynı akışta sundum.</p>
     </article>
     <article class="project">
       <h3>ArticleHub - Makale Yönetim Sistemi</h3>
       <p class="stack">ASP.NET Core 9, Onion Architecture, Entity Framework, Docker</p>
-      <p>İş kurallarını Onion Architecture ile veri erişiminden ayırdım. Birim ve entegrasyon testleri ekledim, uygulama ve veritabanını Docker Compose ile çalıştırdım.</p>
+      <p>Uygulama ve SQL Server’ı tek Docker Compose tanımıyla başlattım. Onion Architecture ile iş kurallarını veri erişiminden ayırıp birim testlerinde doğruladım.</p>
     </article>
     <article class="project">
       <h3>ConsoleSoft Kurumsal Lisanslama Portalı</h3>
       <p class="stack">C# ASP.NET Core, MSSQL, JWT, Onion Architecture</p>
-      <p>Cihaz sınırını yöneten çevrim içi aktivasyonu, imzalı lisans dosyasıyla çevrim dışı kullanıma bağladım. Lisans işlemleri için bir müşteri portalı geliştirdim.</p>
+      <p>İlk çevrim içi aktivasyondan sonra imzalı dosyayı yerelde doğrulayacak bir lisans akışı tasarladım. Günlük kullanım için sunucu bağlantısı gereksinimini kaldırdım.</p>
     </article>
 
     <section class="short-section">
