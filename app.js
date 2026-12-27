@@ -1,4 +1,4 @@
-import { projects } from './projects.js';
+import { projects } from './projects.js?v=2';
 
 const filters = document.querySelector('#filters');
 const grid = document.querySelector('#project-grid');
@@ -14,9 +14,13 @@ const detailPrevious = document.querySelector('#detail-previous');
 const detailNext = document.querySelector('#detail-next');
 const detailPosition = document.querySelector('#detail-position');
 const detailSource = document.querySelector('#detail-source');
-const categories = ['Tümü', ...new Set(projects.map(project => project.category))];
-
-let category = 'Tümü';
+const categories = new Set(projects.map(p => p.category));
+const live = document.querySelector('#live');
+const total = document.querySelector('#total');
+const empty = document.querySelector('#empty');
+const featured = ['langame-laravel', 'blog', 'orbita', 'okey', 'sentiment', 'kayra', 'artofly', 'wordlab', 'revenant'];
+const rank = id => featured.includes(id) ? featured.indexOf(id) : featured.length;
+const collection = [...projects].sort((a,b) => rank(a.id) - rank(b.id));
 
 const normalize = (value) => value.toLocaleLowerCase('tr-TR').normalize('NFD')
   .replace(/\p{Diacritic}/gu, '').replaceAll('ı', 'i').trim();
@@ -43,10 +47,16 @@ function setProjectAddress(projectId) {
 function showGallery(project) {
   const screens = project.screens;
   let current = 0;
-  const buttons = screens.map(([, label], index) => {
+  const buttons = screens.map(([file, label], index) => {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = label;
+    const preview = document.createElement('img');
+    preview.alt = '';
+    preview.loading = 'lazy';
+    preview.src = imagePath(project, file);
+    button.append(preview);
+    button.setAttribute('aria-label', label);
+    button.title = label;
     button.addEventListener('click', () => select(index));
     return button;
   });
@@ -57,12 +67,14 @@ function showGallery(project) {
     buttons.forEach((button, position) => {
       button.setAttribute('aria-pressed', String(position === current));
     });
+    const active = buttons[current];
+    detailGallery.scrollLeft = active.offsetLeft - (detailGallery.clientWidth - active.offsetWidth) / 2;
     const source = imagePath(project, filename);
     detailImage.src = source;
     detailImage.alt = `${project.name} · ${label}`;
     detailOriginal.href = source;
     detailCaption.textContent = label;
-    detailPosition.value = `${current + 1} / ${screens.length}`;
+    detailPosition.textContent = `${current + 1} / ${screens.length}`;
   }
 
   detailGallery.replaceChildren(...buttons);
@@ -90,28 +102,26 @@ function showProject(project) {
     detailSource.removeAttribute('href');
   }
 
-  showGallery(project);
-  dialog.scrollTop = 0;
+  live.hidden = !project.live;
+  if (project.live) live.href = project.live;
+  else live.removeAttribute('href');
   dialog.showModal();
+  dialog.scrollTop = 0;
+  showGallery(project);
   setProjectAddress(project.id);
 }
 
 function renderProjects() {
   const query = normalize(search.value);
-  const matching = projects.filter((project) => {
-    const matchesCategory = category === 'Tümü' || project.category === category;
-    const searchable = [project.name, project.category, project.intro, ...project.stack].join(' ');
+  const matching = collection.filter((project) => {
+    const matchesCategory = !filters.value || project.category === filters.value;
+    const searchable = [project.name, project.category, project.intro, project.id, ...project.stack].join(' ');
     return matchesCategory && normalize(searchable).includes(query);
   });
 
   results.textContent = `${matching.length} proje bulundu.`;
-  if (!matching.length) {
-    const empty = document.createElement('p');
-    empty.className = 'empty';
-    empty.textContent = 'Bu aramayla eşleşen proje bulunamadı.';
-    grid.replaceChildren(empty);
-    return;
-  }
+  total.textContent = matching.length;
+  empty.hidden = matching.length > 0;
 
   grid.replaceChildren(...matching.map((project) => {
     const card = template.content.cloneNode(true);
@@ -119,9 +129,9 @@ function renderProjects() {
     const button = card.querySelector('button');
     const image = media.querySelector('img');
     const [filename] = project.screens[0];
-    media.dataset.category = project.category;
+    media.dataset.id = project.id;
     image.src = imagePath(project, filename);
-    card.querySelector('.card-category').textContent = project.category;
+    card.querySelector('.count span').textContent = project.screens.length;
     card.querySelector('.card-name').textContent = project.name;
     card.querySelector('.card-description').textContent = project.intro;
     card.querySelector('.tags').replaceChildren(...tags(project.stack));
@@ -131,31 +141,67 @@ function renderProjects() {
   }));
 }
 
-for (const option of categories) {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.textContent = option;
-  button.setAttribute('aria-pressed', String(option === category));
-  button.addEventListener('click', () => {
-    category = option;
-    for (const control of filters.children) {
-      control.setAttribute('aria-pressed', String(control === button));
-    }
-    renderProjects();
-  });
-  filters.append(button);
-}
-
+for (const category of categories) filters.add(new Option(category, category));
+filters.addEventListener('change', renderProjects);
 search.addEventListener('input', renderProjects);
-document.querySelector('.feature').addEventListener('click', () => {
-  showProject(projects.find(project => project.id === 'orbita'));
+document.querySelector('#reset').addEventListener('click', () => {
+  search.value = '';
+  filters.value = '';
+  renderProjects();
+  search.focus();
 });
-dialog.addEventListener('click', event => {
-  if (event.target === dialog) {
-    dialog.close();
+
+let touchStart;
+detailImage.addEventListener('touchstart', e => {
+  touchStart = e.touches.length === 1 ? e.touches[0] : null;
+}, {passive: true});
+detailImage.addEventListener('touchend', e => {
+  if (!touchStart) return;
+  const dx = e.changedTouches[0].clientX - touchStart.clientX;
+  const dy = e.changedTouches[0].clientY - touchStart.clientY;
+  if (Math.abs(dx) > Math.max(45, Math.abs(dy) * 1.4)) {
+    (dx < 0 ? detailNext : detailPrevious).click();
   }
+  touchStart = null;
+});
+document.querySelector('.close').addEventListener('click', () => dialog.close());
+dialog.addEventListener('click', event => {
+  if (event.target === dialog) dialog.close();
 });
 dialog.addEventListener('close', () => setProjectAddress(null));
+
+const menu = document.querySelector('#menu');
+const nav = document.querySelector('#nav');
+function toggleMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) toggleMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+
+const copy = document.querySelector('#copy');
+let messageTimer;
+copy.addEventListener('click', async () => {
+  const address = document.querySelector('#email');
+  const status = copy.nextElementSibling;
+  try {
+    await navigator.clipboard.writeText(address.textContent.trim());
+    status.textContent = 'Adres kopyalandı';
+  } catch {
+    window.getSelection().selectAllChildren(address);
+    status.textContent = 'Kopyalamak için adresi seçin';
+  }
+  clearTimeout(messageTimer);
+  messageTimer = setTimeout(() => {status.textContent = '';}, 3000);
+});
 
 renderProjects();
 
