@@ -185,7 +185,7 @@ page('/hakkimda/','Hakkımda','Yazılım mühendisliği eğitimim, stajlarım, a
  <div class="photo">${portrait}</div>
  <div><h1>Hakkımda</h1><p>Ben İsmail Mete Karasubaşı. Fırat Üniversitesi Yazılım Mühendisliği mezunuyum. Ankara’da yaşıyorum.</p>
  <p>Web ve mobil uygulamalarda hem kullanıcı arayüzünü hem de arkasındaki servisleri geliştiriyorum. Çalışmalarım arasında insan kaynakları analitiği, üretim takibi ve dil öğrenme uygulamaları var.</p>
- <p>Üniversitede test otomasyonu ve görüntü sınıflandırma üzerine araştırma yaptım. Satranç kulübünde üç dönem başkanlık yaptım ve KAIRA takımının yazılım çalışmalarını yönettim.</p>
+ <p>Lisans öğrencisiyken TÜBİTAK 2209-A kapsamında cilt lezyonlarının sınıflandırılmasına yönelik bir araştırma projesi yürüttüm. FÜBAP destekli RARE projesinde ise test otomasyonu üzerine araştırmacı olarak çalıştım. Satranç kulübünde üç dönem başkanlık yaptım ve KAIRA takımının yazılım çalışmalarını yönettim.</p>
  <div class="actions"><a class="primary" href="/ozgecmis/">${svg('cv')}Özgeçmiş</a><a class="secondary" href="/iletisim/">İletişim ${svg('arrow')}</a></div></div>
 </section>
 <section class="block timeline"><h2>Deneyim ve araştırma</h2>
@@ -193,7 +193,7 @@ ${[
  ['Şubat – Haziran 2026','T4 People Analytics','Full Stack Geliştirici Stajyeri','DataHub servislerini Next.js’ten NestJS’e taşıdım. Rol tabanlı erişim ve şirket verilerinin ayrıştırılması üzerine çalıştım.'],
  ['Ekim – Aralık 2025','Fırat Üniversitesi · FÜBAP','Lisans Araştırmacısı','RARE projesinde ekibimle test senaryolarını farklı otomasyon araçları arasında dönüştüren bir sistem geliştirdim.'],
  ['Haziran – Eylül 2025','Mikron Makina','Full Stack Yazılım Stajyeri','Üretim takibi ve destek talepleri için .NET uygulamaları geliştirdim. SignalR ile bildirimleri anlık ilettim.'],
- ['Kasım 2024 – Nisan 2025','Fırat Üniversitesi · TÜBİTAK 2209-A','Lisans Araştırmacısı','HAM10000 ve ISIC veri kümelerindeki cilt lezyonlarını sınıflandırmak için PyTorch ile hibrit bir model geliştirdim.']
+ ['Kasım 2024 – Nisan 2025','Fırat Üniversitesi · TÜBİTAK 2209-A','Proje Yürütücüsü','HAM10000 ve ISIC veri kümelerindeki cilt lezyonlarını sınıflandırmak için PyTorch ile hibrit bir model geliştirdim.']
 ].map(([date,name,role,text])=>`<div class="mapping-row"><span>${date}</span><div><h3>${name}</h3><strong>${role}</strong><p>${text}</p></div></div>`).join('')}</section>`);
 page('/iletisim/','İletişim','İsmail Mete Karasubaşı ile e-posta, LinkedIn veya GitHub üzerinden iletişim kurun.',`
 <section class="connect"><div><h1>İletişim</h1><p class="lead">Bir proje veya iş fırsatı hakkında konuşmak için bana ulaşabilirsiniz.</p></div>
