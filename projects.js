@@ -3,7 +3,6 @@ export const projects = [
     id: 'orbita', name: 'ORBITA 3D', category: 'Simülasyon',
     intro: 'Kapalı bir yaşam alanında bitki gelişimi ve çevresel koşullar için 3B görev simülasyonu.',
     detail: 'Üç boyutlu bir yetiştirme kabininde su, gaz ve besin akışlarını izleyin. Arıza senaryolarını çalıştırıp bitki gelişimini ve sensör ölçümlerini karşılaştırın.',
-    stack: ['Python', 'PyQt5', 'OpenGL'],
     repository: 'MeteKarasubasi/kapal--uzay-ortam--simulasyon',
     screens: [
       ['gorev-kontrolu', 'Görev kontrolü'],
@@ -38,7 +37,6 @@ export const projects = [
     id: 'articlehub', name: 'ArticleHub', category: 'Web',
     intro: 'Yazar, editör ve okuyucu akışlarını tek platformda birleştiren yayın uygulaması.',
     detail: 'Yazarlar taslak hazırlayıp editör onayına gönderir. Okuyucular yayımlanan makalelerde arama yapabilir, kategorilere göz atabilir ve favori listesi oluşturabilir.',
-    stack: ['ASP.NET Core', 'Entity Framework'],
     repository: 'MeteKarasubasi/ArticleHub',
     screens: [
       ['ana-sayfa', 'Yayın ana sayfası'],
@@ -73,7 +71,6 @@ export const projects = [
     live: 'https://metekarasubasi.github.io/Okey/',
     intro: 'Dört oyuncuyu aynı masada buluşturan çevrimiçi 101 Okey uygulaması.',
     detail: 'Dört oyuncunun aynı masada oynayabildiği çevrim içi 101 Okey. Sunucu her odanın durumunu ayrı tutar, hamleleri doğrular ve WebSocket ile diğer oyunculara iletir.',
-    stack: ['Expo', 'TypeScript', 'WebSocket'],
     screens: [
       ['lobi', 'Oyun lobisi'],
       ['hesap-olusturma', 'Hesap oluşturma'],
@@ -92,7 +89,6 @@ export const projects = [
     id: 'notiva', name: 'Notiva', category: 'Mobil',
     intro: 'Not yazma, düzenleme ve görev takibi için Android uygulaması.',
     detail: 'Notları ve görevleri cihazda saklayan Android uygulaması. İnternet bağlantısı olmadan notlarınızı düzenleyebilir, hatırlatma ekleyebilir ve tamamladığınız işleri işaretleyebilirsiniz.',
-    stack: ['Kotlin', 'Jetpack Compose', 'Android'],
     repository: 'MeteKarasubasi/Notiva-Modern-Notepad-App',
     screens: [
       ['not-listesi', 'Not listesi'],
@@ -123,7 +119,6 @@ export const projects = [
     id: 'revenant', name: 'R.E.V.E.N.A.N.T.', category: 'Masaüstü',
     intro: 'Yerel modellerle sohbet etmek için ajan seçimi ve animasyonlu bir kontrol arayüzü.',
     detail: 'Masaüstü asistanı, farklı görevler için yerel dil modelleri kullanıyor. React Three Fiber arayüzünde bir asistan seçip Ollama üzerinden sohbet edebilirsiniz.',
-    stack: ['React Three Fiber', 'Ollama', 'Vite'],
     repository: 'MeteKarasubasi/R.E.V.E.N.A.N.T',
     screens: [
       ['arayuz', 'Asistan arayüzü'],
@@ -138,7 +133,6 @@ export const projects = [
     live: 'https://artofly.com/tr',
     intro: 'Sanat eserlerini, dönemleri ve kavramları bir araya getiren dijital arşiv.',
     detail: 'Sanatçıları, eserleri ve sanat akımlarını bir araya getiren dijital arşiv. 1.500 eserden oluşan dizin ve eser sayfaları yalnızca ihtiyaç anında yükleniyor.',
-    stack: ['React', 'Vite'],
     screens: [
       ['ana-sayfa', 'Artofly ana sayfası'],
       ['galeri', 'Eser galerisi'],
@@ -153,7 +147,6 @@ export const projects = [
     live: 'https://langame-edu.onrender.com/',
     intro: 'Kelime kartları, sözlük, quiz ve okuma alıştırmalarını bir araya getiren öğrenme platformu.',
     detail: 'Yanıtlarınıza göre kelimelerin tekrar tarihini belirleyen bir öğrenme platformu. Günlük kartları çalışabilir, eşleştirme oyunları oynayabilir ve okuma alıştırmaları yapabilirsiniz.',
-    stack: ['Laravel', 'Vue', 'SQLite'],
     screens: [
       ['ana-sayfa', 'Langame ana sayfası'],
       ['giris', 'Giriş'],
@@ -190,7 +183,6 @@ export const projects = [
     id: 'ticket', name: 'Ticket Management', category: 'Web',
     intro: 'Talep atama, durum yönetimi ve raporlama için rol tabanlı destek paneli.',
     detail: 'Destek ekibi talepleri önceliğe göre filtreleyebilir, ekip üyelerine atayabilir ve durum geçmişini inceleyebilir. SignalR, değişiklikleri anlık bildirimlerle iletir.',
-    stack: ['ASP.NET Core', 'SQL Server'],
     repository: 'MeteKarasubasi/Ticket-Management-System',
     screens: [
       ['panel', 'Gösterge paneli'],
@@ -227,7 +219,6 @@ export const projects = [
     id: 'glasssoft', name: 'GlassSoft', category: 'Web',
     intro: 'Müşteri, sipariş, stok ve üretim işlemleri için cam sektörü ERP uygulaması.',
     detail: 'Cam üreticilerine yönelik bu ekip projesi, müşteri ve sipariş kayıtlarını stok ve üretim verileriyle birleştiriyor. Galeride örnek kayıtlarla müşteri yönetimi ve raporlama adımlarını görebilirsiniz.',
-    stack: ['.NET', 'SQL Server', 'EF Core'],
     screens: [
       ['panel', 'ERP gösterge paneli'],
       ['yonetici-girisi', 'Yönetici girişi'],
@@ -270,7 +261,6 @@ export const projects = [
     live: 'https://kayra-aluminyum.vercel.app/',
     intro: 'Ürün kataloğu, proje galerisi ve içerik yönetimi olan kurumsal web uygulaması.',
     detail: 'Ziyaretçiler ürünleri ve tamamlanmış projeleri inceleyip teklif isteyebilir. Yönetim panelinden katalog, proje görselleri ve gelen talepler yönetilir.',
-    stack: ['Next.js', 'PostgreSQL', 'Prisma'],
     screens: [
       ['ana-sayfa', 'Kurumsal ana sayfa'],
       ['urunler', 'Ürün kataloğu'],
@@ -305,7 +295,6 @@ export const projects = [
     id: 'yol-arkadasim', name: 'Yol Arkadaşım', category: 'Web',
     intro: 'Elektrikli araç seçimi ve şarj maliyeti hesabı sunan ekip projesi.',
     detail: 'Ekibimizle geliştirdiğimiz uygulama, elektrikli araçların batarya kapasitesi ve şarj tarifesine göre maliyeti hesaplıyor. Ekranlarda örnek araç ve tarife verileri kullanıldı.',
-    stack: ['Django', 'REST API', 'SQLite'],
     screens: [
       ['ana-sayfa', 'Proje ana sayfası'],
       ['hakkimizda', 'Hakkımızda'],
@@ -322,7 +311,6 @@ export const projects = [
     id: 'wordlab', name: 'YDS WordLab', category: 'Eğitim',
     intro: 'YDS kelime çalışması, deneme soruları ve tekrar modları için web aracı.',
     detail: 'Kelime kartları, soru türlerine göre alıştırmalar ve 15 soruluk denemelerle YDS hazırlığı. İlerleme tarayıcıda saklanır ve başka bir cihaza aktarılabilir.',
-    stack: ['JavaScript', 'Web'],
     screens: [
       ['ana-sayfa', 'Çalışma modları'],
       ['fill', 'Boşluk doldurma'],
@@ -372,7 +360,6 @@ export const projects = [
     live: 'https://sentiment-chat-frontend.vercel.app/',
     intro: 'Şifreli odalarda Türkçe mesajları analiz eden bir ekip projesi.',
     detail: 'Sınırlı sürede tamamladığımız ekip çalışmasında Türkçe mesajları BERT ile analiz eden Python servisi üzerinde çalıştım. İlk dört görselde yenilenen arayüz, sonraki ekranlarda önceki sürüm yer alıyor. Etiketler örnek verilerle gösterildi.',
-    stack: ['React', '.NET', 'SQLite', 'Python', 'BERT'],
     repository: 'MeteKarasubasi/sentiment-backend-api',
     screens: [
       ['01-duygu-etiketli-sohbet', 'Duygu etiketli sohbet'],
@@ -394,7 +381,6 @@ export const projects = [
     id: 'langame', name: 'Langame React', category: 'Eğitim',
     intro: 'Öğrenme yolu, yapı notları ve kişiselleştirilebilir bir İngilizce sözlük.',
     detail: 'Cümle dizme alıştırması doğru cevabı gösterip bir sonraki soruya ilerler. Eklenen kelime ve yıldız bilgisi tarayıcıda korunur. Sözlük JSON olarak dışa aktarılabilir.',
-    stack: ['React', 'Express', 'Vite'],
     screens: [
       ['ogrenme-yolu', 'Öğrenme yolu'],
       ['sekme-02', 'Ses stüdyosu'],
@@ -420,7 +406,6 @@ export const projects = [
     id: 'axolotl', name: 'Axolotl Squad', category: 'Web',
     intro: 'Koleksiyon görsellerini ve proje sayfalarını sunan dijital vitrin.',
     detail: 'Ana sayfa ve koleksiyon galerisi Next.js ile sunulur. Görselin ayrıntı penceresi galeriden açılır. Mint sayfası koleksiyon duyurusunu gösterir.',
-    stack: ['Next.js', 'React'],
     screens: [
       ['ana-sayfa', 'Koleksiyon ana sayfası'],
       ['galeri', 'Koleksiyon galerisi'],
@@ -433,7 +418,6 @@ export const projects = [
     id: 'blog', name: 'Blog Website', category: 'Web',
     intro: 'İçerik düzenleme, kategori yönetimi ve yorum onayı içeren blog uygulaması.',
     detail: 'Yazarlar içerik hazırlayabilir, yazıları kategorilere ayırabilir ve yorumları yayından önce inceleyebilir. İlk dört ekran yeni tasarımı, diğerleri önceki sürümün yayın ve yönetim adımlarını gösteriyor.',
-    stack: ['Django', 'SQLite'],
     screens: [
       ['01-yayin-anasayfasi', 'Yayın ana sayfası'],
       ['02-yazi-detayi', 'Makale sayfası'],
@@ -470,7 +454,6 @@ export const projects = [
     id: 'healtree', name: 'HealTree', category: 'Web',
     intro: 'Graf veritabanına bağlı bir kayıt dizini, arama ve detay arayüzü.',
     detail: 'Hastalıklar ve ilaçlar arasındaki bağlantıları incelemek için Neo4j kullanan sağlık dizini. Galeride örnek verilerle arama ve kayıt ayrıntıları yer alıyor.',
-    stack: ['Vite', 'Flask', 'Neo4j'],
     screens: [
       ['dizin', 'Yerel kayıt dizini'],
       ['anasayfa', 'Ana sayfa'],
@@ -482,7 +465,6 @@ export const projects = [
     id: 'ai-melanoma', name: 'DermaAI', category: 'Web',
     intro: 'Hasta kaydı, hekim dizini ve randevu işlemleri için web prototipi.',
     detail: 'Hasta kaydından hekim seçimine ve randevu iptaline kadar uzanan hastane prototipi. Ekranlar örnek hasta verileriyle hazırlandı. Görüntü sınıflandırma modeli doğrulanmadı.',
-    stack: ['Next.js', 'Firebase', 'TypeScript'],
     screens: [
       ['panel', 'Sentetik hasta paneli'],
       ['anasayfa', 'Ana sayfa'],
@@ -503,7 +485,6 @@ export const projects = [
     id: 'dermatology', name: 'Dermatology Hospital', category: 'Web',
     intro: 'Hastane arama, hasta kaydı ve dermatoloji randevuları için web uygulaması.',
     detail: 'Hastalar hastane dizininde arama yapabilir, hesap açabilir ve randevularını takip edebilir. Galeride örnek hesapla tamamlanan randevu süreci yer alıyor.',
-    stack: ['Next.js', 'Firebase', 'TypeScript'],
     screens: [
       ['dizin', 'Hastane dizini'],
       ['anasayfa', 'Ana sayfa'],
@@ -522,7 +503,6 @@ export const projects = [
     id: 'cilt-kanseri-tespiti', name: 'Cilt Kanseri Tespit Sistemi', category: 'Web',
     intro: 'Görüntü yükleme ve ön izleme sunan araştırma amaçlı ekip projesi.',
     detail: 'Araştırma ekibinin geliştirdiği görüntü inceleme arayüzü. Yükleme, ön izleme ve silme adımları yapay bir desenle gösteriliyor. Modelin çalışması doğrulanmadı.',
-    stack: ['Flask', 'Python'],
     screens: [
       ['ana-sayfa', 'Araştırma arayüzü'],
       ['yukleme', 'Görsel yükleme ve analiz formu'],
@@ -535,7 +515,6 @@ export const projects = [
     id: 'lgs-soru', name: 'LGS Soru Tahmin Sistemi', category: 'Eğitim',
     intro: 'Konu analizi ve soru üretimi akışları için ekip projesinin web arayüzü.',
     detail: 'Ekip olarak hazırladığımız eğitim prototipinde konu analizi, soru üretim formu ve geçmiş ekranları bulunuyor. Galeri arayüzü gösteriyor, üretilen soruların doğruluğu değerlendirilmedi.',
-    stack: ['JavaScript', 'HTML', 'CSS'],
     screens: [
       ['ana-sayfa', 'Uygulama ana sayfası'],
       ['konu', 'Konu analizi formu'],
@@ -550,7 +529,6 @@ export const projects = [
     id: 'consolesoft', name: 'ConsoleSoft Licensing Portal', category: 'Web',
     intro: 'Ürünleri, lisans politikalarını ve modülleri gösteren salt okunur Razor kataloğu.',
     detail: 'Ürünler, abonelik politikaları ve modülleri gösteren salt okunur lisans kataloğu. Örnek GlassSoft kaydında beş abonelik politikası ve sekiz modül yer alıyor.',
-    stack: ['.NET', 'EF Core', 'SQL Server'],
     screens: [
       ['urun-katalogu', 'Ürün kataloğu ve lisans politikaları'],
       ['mobil-katalog', 'Mobil ürün kataloğu'],

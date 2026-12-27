@@ -3,128 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08090d">
+  <meta name="theme-color" content="#090a0f">
   <title>İsmail Mete Karasubaşı | Yazılım Mühendisi</title>
-  <meta name="description" content="İsmail Mete Karasubaşı'nın yazılım portföyü. Web, mobil, masaüstü, simülasyon ve oyun projelerinden ekran görüntüleri ve teknik ayrıntılar.">
+  <meta name="description" content="İsmail Mete Karasubaşı, yazılım mühendisi. Web ve mobil uygulamalar, teknoloji seçimleri ve proje galerileri.">
+  <link rel="canonical" href="https://metekarasubasi.github.io/">
   <meta property="og:title" content="İsmail Mete Karasubaşı | Yazılım Mühendisi">
-  <meta property="og:description" content="Projelerimi ekran görüntüleri, teknik ayrıntılar ve çalışan uygulamalar üzerinden inceleyin.">
-  <meta property="og:image" content="https://metekarasubasi.github.io/media/langame-laravel/ana-sayfa.webp">
+  <meta property="og:description" content="İsmail Mete Karasubaşı, yazılım mühendisi. Web ve mobil uygulamalar, teknoloji seçimleri ve proje galerileri.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="./mark.svg">
-  <link rel="preload" as="font" type="font/woff2" href="./fonts/manrope-latin-wght-normal.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="./fonts/manrope-latin-ext-wght-normal.woff2" crossorigin>
-  <link rel="stylesheet" href="./portfolio.css?v=2">
-  <script type="module" src="./app.js?v=2"></script>
+  <meta property="og:image" content="https://metekarasubasi.github.io/portrait.jpg">
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-latin-ext-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio.css?v=3">
+  <script src="/app.js?v=3" defer></script>
 </head>
-<body id="baslangic">
-  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
-    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
-    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.09c-3.11.67-3.77-1.32-3.77-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.1-1.24-5.1-5.53 0-1.22.44-2.22 1.16-3-.11-.28-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.15a10.62 10.62 0 0 1 5.58 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.53.22 2.67.11 2.95.72.78 1.16 1.78 1.16 3 0 4.3-2.62 5.25-5.11 5.53.4.35.76 1.03.76 2.08v3.07c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 1Z"/></symbol>
-    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3.7 2h16.6A1.7 1.7 0 0 1 22 3.7v16.6a1.7 1.7 0 0 1-1.7 1.7H3.7A1.7 1.7 0 0 1 2 20.3V3.7A1.7 1.7 0 0 1 3.7 2ZM5 9.6V19h3V9.6Zm1.5-4.8a1.74 1.74 0 1 0 0 3.48 1.74 1.74 0 0 0 0-3.48Zm3.5 4.8V19h3v-4.7c0-1.22.23-2.4 1.76-2.4 1.5 0 1.54 1.4 1.54 2.5V19h3v-5.18c0-2.55-.55-4.51-3.53-4.51-1.44 0-2.42.8-2.83 1.55V9.6Z"/></symbol>
-    <symbol id="photos" viewBox="0 0 24 24"><rect x="6" y="3" width="15" height="15" rx="3"/><path d="M3 7v11q0 3 3 3h11M6 14l4-4 4 4 3-3 4 4"/><circle cx="15" cy="7.7" r="1"/></symbol>
-    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
-  </svg>
-  <a class="skip" href="#projeler">Projelere atla</a>
-  <header class="wrap mast">
-    <a class="brand" href="#baslangic" aria-label="İsmail Mete Karasubaşı ana sayfa"><img src="./mark.svg" width="50" height="36" alt=""></a>
-    <nav aria-label="Ana menü" id="nav">
-      <a href="#projeler">Projeler</a>
-      <a href="#hakkimda">Hakkımda</a>
-      <a href="./ozgecmis/">Özgeçmiş <svg><use href="#up-right"/></svg></a>
-    </nav>
-    <a class="contact" href="#iletisim"><svg><use href="#mail"/></svg> İletişim</a>
-    <button id="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
-  </header>
-  <main>
-    <section class="hero wrap" aria-labelledby="name">
-      <div class="intro">
-        <p class="role"><span></span>Yazılım Mühendisi</p>
-        <h1 id="name">İsmail Mete<br>Karasubaşı</h1>
-        <p class="summary">React, .NET ve Python ile web ve mobil uygulamalar geliştiriyorum.</p>
-        <div class="actions">
-          <a class="primary" href="#projeler">Projeleri incele <svg><use href="#down"/></svg></a>
-          <a class="social" href="https://github.com/MeteKarasubasi" aria-label="GitHub" title="GitHub"><svg><use href="#github"/></svg></a>
-          <a class="social" href="https://www.linkedin.com/in/ismail-mete-karasuba%C5%9F%C4%B1-253077225/" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#linkedin"/></svg></a>
-        </div>
-      </div>
-      <div class="art" aria-hidden="true"><img src="./ribbon.webp" alt="" fetchpriority="high" width="1980" height="1530"></div>
-    </section>
-    <section class="work wrap" id="projeler" aria-labelledby="work-title">
-      <div class="toolbar">
-        <h2 id="work-title">Projeler <sup id="total"></sup></h2>
-        <div class="controls">
-          <label class="search">
-            <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-            <input id="project-search" type="search" placeholder="Proje ara" aria-label="Proje veya teknoloji ara">
-          </label>
-          <label class="filter">
-            <svg viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
-            <select id="filters" aria-label="Proje kategorisi"><option value="">Tüm kategoriler</option></select>
-            <svg class="caret"><use href="#right"/></svg>
-          </label>
-        </div>
-      </div>
-      <span class="sr" id="results" aria-live="polite"></span>
-      <div id="project-grid"></div>
-      <div id="empty" hidden><p>Aramanla eşleşen proje bulunamadı.</p><button id="reset">Filtreleri temizle</button></div>
-      <noscript>Proje galerisini görmek için JavaScript’i etkinleştirin.</noscript>
-    </section>
-    <section class="bio wrap" id="hakkimda">
-      <h2>Hakkımda</h2>
-      <div>
-        <p>Fırat Üniversitesi Yazılım Mühendisliği mezunuyum. T4 People Analytics’te insan kaynakları verilerini işleyen servisler, Mikron Makina’da üretim ve destek süreçlerini takip eden uygulamalar geliştirdim.</p>
-        <p>Web ve mobil arayüzlerde React ve React Native, sunucu tarafında .NET, NestJS ve Python kullanıyorum. Araştırma projelerimde test otomasyonu ve görüntü sınıflandırma üzerine çalıştım.</p>
-        <a href="./ozgecmis/">Özgeçmişimi incele <svg><use href="#up-right"/></svg></a>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap" id="iletisim">
-    <h2>İletişim</h2>
-    <div class="reach">
-      <a id="email" href="mailto:ismailmetekarasubasi@gmail.com">ismailmetekarasubasi@gmail.com <svg><use href="#up-right"/></svg></a>
-      <button id="copy" aria-label="E-posta adresini kopyala" title="E-posta adresini kopyala"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg></button>
-      <span role="status"></span>
-    </div>
-    <div class="end"><span>İsmail Mete Karasubaşı</span><a href="#baslangic">Başa dön <svg class="reverse"><use href="#down"/></svg></a></div>
-  </footer>
-  <dialog id="project-dialog" aria-labelledby="detail-title">
-    <div class="dialog-bar">
-      <span id="detail-category"></span>
-      <a id="live" target="_blank" rel="noopener" hidden>Canlı site <svg><use href="#up-right"/></svg></a>
-      <a id="detail-source" target="_blank" rel="noopener" hidden><svg><use href="#github"/></svg> GitHub</a>
-      <button class="close" aria-label="Galeriyi kapat" autofocus><svg><use href="#x"/></svg></button>
-    </div>
-    <div class="detail">
-      <h2 id="detail-title"></h2>
-      <p id="detail-copy"></p>
-      <div id="detail-tags" class="tags"></div>
-      <figure>
-        <div class="stage">
-          <button id="detail-previous" aria-label="Önceki görsel"><svg class="reverse"><use href="#right"/></svg></button>
-          <img id="detail-image" alt="">
-          <button id="detail-next" aria-label="Sonraki görsel"><svg><use href="#right"/></svg></button>
-        </div>
-        <figcaption>
-          <span id="detail-position" aria-label="Görsel sırası"></span><span id="detail-caption" aria-live="polite"></span>
-          <a id="detail-original" aria-label="Görseli tam boy aç" title="Görseli tam boy aç" target="_blank" rel="noopener"><svg><use href="#expand"/></svg></a>
-        </figcaption>
-      </figure>
-      <div id="detail-gallery" role="group" aria-label="Proje ekranları"></div>
-    </div>
-  </dialog>
-  <template id="project-template">
-    <article class="card">
-      <button type="button" class="card-button">
-        <span class="card-media"><img alt="" loading="lazy"><span class="count"><svg><use href="#photos"/></svg><span></span></span></span>
-        <span class="card-heading"><span class="card-name"></span><svg><use href="#up-right"/></svg></span>
-        <span class="card-description"></span>
-        <span class="tags"></span>
-      </button>
-    </article>
-  </template>
+<body id="ust">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="mast wrap">
+ <a class="brand" href="/" aria-label="İsmail Mete Karasubaşı ana sayfa"><img src="/mark.svg" width="46" height="36" alt=""><span>İsmail Mete Karasubaşı</span></a>
+ <nav id="nav" aria-label="Ana menü"><a href="/" aria-current="page">Ana sayfa</a><a href="/projeler/">Projeler</a><a href="/teknolojiler/">Teknolojiler</a><a href="/hakkimda/">Hakkımda</a><a href="/ozgecmis/">Özgeçmiş</a></nav>
+ <a class="contact" href="/iletisim/"><svg aria-hidden="true" class=""><use href="/icons.svg#mail"/></svg>İletişim</a>
+ <button id="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" class=""><use href="/icons.svg#bars"/></svg></button></header>
+<main id="icerik" class="wrap">
+<section class="hero">
+  <div class="intro">
+    <p class="role">Yazılım Mühendisi</p>
+    <h1>İsmail Mete<br>Karasubaşı</h1>
+    <p class="summary">React ve React Native ile arayüzler, Python ve .NET ile web servisleri geliştiriyorum.</p>
+    <div class="actions"><a class="primary" href="/projeler/">Projelerimi incele <svg aria-hidden="true" class=""><use href="/icons.svg#arrow"/></svg></a><a class="secondary" href="/ozgecmis/"><svg aria-hidden="true" class=""><use href="/icons.svg#cv"/></svg>Özgeçmiş</a></div>
+    <div class="socials"><a href="https://github.com/MeteKarasubasi" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class=""><use href="/icons.svg#github"/></svg></a><a href="https://www.linkedin.com/in/ismail-mete-karasuba%C5%9F%C4%B1-253077225/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" class=""><use href="/icons.svg#linkedin"/></svg></a><span><svg aria-hidden="true" class=""><use href="/icons.svg#pin"/></svg> Ankara, Türkiye</span></div>
+  </div>
+  <div class="art"><div class="orbit"></div><img class="portrait" src="/portrait.jpg" alt="İsmail Mete Karasubaşı" width="1280" height="1045" fetchpriority="high"></div>
+</section>
+<section class="block" id="one-cikanlar">
+ <div class="title-row"><h2>Öne çıkan projeler</h2><a href="/projeler/">Tüm projeler (22) <svg aria-hidden="true" class=""><use href="/icons.svg#arrow"/></svg></a></div>
+ <div class="cards"><article class="card" data-category="Eğitim" data-terms="langame-laravel Langame Eğitim Kelime kartları, sözlük, quiz ve okuma alıştırmalarını bir araya getiren öğrenme platformu. Laravel PHP Vue.js Inertia.js Tailwind CSS SQLite SQL">
+  <a href="/projeler/langame-laravel/">
+    <div class="cover langame-laravel"><img alt="Langame · Langame ana sayfası" src="/media/langame-laravel/ana-sayfa.webp" loading="lazy"><span class="count"><svg aria-hidden="true" class=""><use href="/icons.svg#photos"/></svg>29</span></div>
+    <h3>Langame<svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></h3>
+    <p>Kelime kartları, sözlük, quiz ve okuma alıştırmalarını bir araya getiren öğrenme platformu.</p>
+  </a>
+  <div class="tags"><a class="tag" href="/teknolojiler/laravel/"><svg aria-hidden="true" class="logo laravel"><use href="/icons.svg#tech-laravel"/></svg>Laravel</a><a class="tag" href="/teknolojiler/php/"><svg aria-hidden="true" class="logo php"><use href="/icons.svg#tech-php"/></svg>PHP</a><a class="tag" href="/teknolojiler/vue/"><svg aria-hidden="true" class="logo vue"><use href="/icons.svg#tech-vuedotjs"/></svg>Vue.js</a><a class="more" href="/projeler/langame-laravel/#teknoloji" aria-label="Diğer teknolojiler">+4</a></div>
+ </article>
+<article class="card" data-category="Web" data-terms="blog Blog Website Web İçerik düzenleme, kategori yönetimi ve yorum onayı içeren blog uygulaması. Django Python HTML CSS Bootstrap SQLite SQL">
+  <a href="/projeler/blog/">
+    <div class="cover blog"><img alt="Blog Website · Yayın ana sayfası" src="/media/blog/01-yayin-anasayfasi.webp" loading="lazy"><span class="count"><svg aria-hidden="true" class=""><use href="/icons.svg#photos"/></svg>29</span></div>
+    <h3>Blog Website<svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></h3>
+    <p>İçerik düzenleme, kategori yönetimi ve yorum onayı içeren blog uygulaması.</p>
+  </a>
+  <div class="tags"><a class="tag" href="/teknolojiler/django/"><svg aria-hidden="true" class="logo django"><use href="/icons.svg#tech-django"/></svg>Django</a><a class="tag" href="/teknolojiler/python/"><svg aria-hidden="true" class="logo python"><use href="/icons.svg#tech-python"/></svg>Python</a><a class="tag" href="/teknolojiler/html/"><svg aria-hidden="true" class="logo html"><use href="/icons.svg#tech-html5"/></svg>HTML</a><a class="more" href="/projeler/blog/#teknoloji" aria-label="Diğer teknolojiler">+4</a></div>
+ </article>
+<article class="card" data-category="Simülasyon" data-terms="orbita ORBITA 3D Simülasyon Kapalı bir yaşam alanında bitki gelişimi ve çevresel koşullar için 3B görev simülasyonu. Python PyQt5 OpenGL">
+  <a href="/projeler/orbita/">
+    <div class="cover orbita"><img alt="ORBITA 3D · Görev kontrolü" src="/media/orbita/gorev-kontrolu.webp" loading="lazy"><span class="count"><svg aria-hidden="true" class=""><use href="/icons.svg#photos"/></svg>26</span></div>
+    <h3>ORBITA 3D<svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></h3>
+    <p>Kapalı bir yaşam alanında bitki gelişimi ve çevresel koşullar için 3B görev simülasyonu.</p>
+  </a>
+  <div class="tags"><a class="tag" href="/teknolojiler/python/"><svg aria-hidden="true" class="logo python"><use href="/icons.svg#tech-python"/></svg>Python</a><a class="tag" href="/teknolojiler/pyqt/"><svg aria-hidden="true" class="logo pyqt"><use href="/icons.svg#tech-qt"/></svg>PyQt5</a><a class="tag" href="/teknolojiler/opengl/"><svg aria-hidden="true" class="logo opengl"><use href="/icons.svg#tech-opengl"/></svg>OpenGL</a></div>
+ </article></div>
+</section>
+<section class="block">
+ <div class="title-row"><h2>Kullandığım teknolojiler</h2><a href="/teknolojiler/">Tüm teknolojiler <svg aria-hidden="true" class=""><use href="/icons.svg#arrow"/></svg></a></div>
+ <div class="skills"><a class="skill" data-category="Arayüz" data-terms="React react Sentiment Chat Kayra Alüminyum Artofly R.E.V.E.N.A.N.T. Langame React Axolotl Squad HealTree DermaAI Dermatology Hospital" href="/teknolojiler/react/"><svg aria-hidden="true" class="logo react"><use href="/icons.svg#tech-react"/></svg><span>React<small>9 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Diller" data-terms="TypeScript typescript Keyif 101 Kayra Alüminyum Artofly R.E.V.E.N.A.N.T. Langame React Axolotl Squad HealTree DermaAI Dermatology Hospital" href="/teknolojiler/typescript/"><svg aria-hidden="true" class="logo typescript"><use href="/icons.svg#tech-typescript"/></svg><span>TypeScript<small>9 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Diller" data-terms="Python python Blog Website ORBITA 3D Sentiment Chat R.E.V.E.N.A.N.T. Yol Arkadaşım HealTree DermaAI Dermatology Hospital Cilt Kanseri Tespit Sistemi LGS Soru Tahmin Sistemi" href="/teknolojiler/python/"><svg aria-hidden="true" class="logo python"><use href="/icons.svg#tech-python"/></svg><span>Python<small>10 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Sunucu" data-terms=".NET dotnet Sentiment Chat Kayra Alüminyum ArticleHub Ticket Management GlassSoft ConsoleSoft Licensing Portal" href="/teknolojiler/dotnet/"><svg aria-hidden="true" class="logo dotnet"><use href="/icons.svg#tech-dotnet"/></svg><span>.NET<small>6 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Mobil ve masaüstü" data-terms="React Native react-native Keyif 101" href="/teknolojiler/react-native/"><svg aria-hidden="true" class="logo react-native"><use href="/icons.svg#tech-react"/></svg><span>React Native<small>1 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Sunucu" data-terms="Django django Blog Website Yol Arkadaşım" href="/teknolojiler/django/"><svg aria-hidden="true" class="logo django"><use href="/icons.svg#tech-django"/></svg><span>Django<small>2 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Arayüz" data-terms="Next.js nextjs Kayra Alüminyum Axolotl Squad DermaAI Dermatology Hospital" href="/teknolojiler/nextjs/"><svg aria-hidden="true" class="logo nextjs"><use href="/icons.svg#tech-nextdotjs"/></svg><span>Next.js<small>4 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="skill" data-category="Veri ve bulut" data-terms="PostgreSQL postgresql Kayra Alüminyum Yol Arkadaşım" href="/teknolojiler/postgresql/"><svg aria-hidden="true" class="logo postgresql"><use href="/icons.svg#tech-postgresql"/></svg><span>PostgreSQL<small>2 proje</small></span><svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a></div>
+</section></main>
+<footer class="wrap"><a href="/iletisim/">İletişim <svg aria-hidden="true" class=""><use href="/icons.svg#up-right"/></svg></a><a class="email" href="mailto:ismailmetekarasubasi@gmail.com">ismailmetekarasubasi@gmail.com</a><a href="https://github.com/MeteKarasubasi" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class=""><use href="/icons.svg#github"/></svg></a><a href="https://www.linkedin.com/in/ismail-mete-karasuba%C5%9F%C4%B1-253077225/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" class=""><use href="/icons.svg#linkedin"/></svg></a><a class="top" href="#ust" aria-label="Başa dön"><svg aria-hidden="true" class="reverse"><use href="/icons.svg#down"/></svg></a></footer>
 </body>
 </html>
